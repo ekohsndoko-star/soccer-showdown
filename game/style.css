@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0c1e13;
+  color: #eef1f5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: min(1280px, 100vw);
+  padding: 8px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  cursor: crosshair;
+}
+
+.tag {
+  margin: 10px 4px 0;
+  font-size: 13px;
+  color: #9aa5b1;
+  text-align: center;
+}
